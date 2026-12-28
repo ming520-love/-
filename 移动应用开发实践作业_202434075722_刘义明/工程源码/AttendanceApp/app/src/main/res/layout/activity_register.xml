@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="@color/bg">
+    <TextView android:layout_width="match_parent" android:layout_height="56dp"
+        android:background="@color/primary" android:gravity="center_vertical" android:paddingStart="20dp"
+        android:text="注册账号" android:textColor="#FFFFFF" android:textSize="20sp" />
+    <EditText android:id="@+id/etAccount" android:layout_width="match_parent" android:layout_height="50dp"
+        android:layout_marginHorizontal="24dp" android:layout_marginTop="24dp" android:hint="账号"
+        android:background="@drawable/bg_input" android:paddingHorizontal="14dp" />
+    <EditText android:id="@+id/etName" android:layout_width="match_parent" android:layout_height="50dp"
+        android:layout_marginHorizontal="24dp" android:layout_marginTop="12dp" android:hint="姓名"
+        android:background="@drawable/bg_input" android:paddingHorizontal="14dp" />
+    <EditText android:id="@+id/etPassword" android:layout_width="match_parent" android:layout_height="50dp"
+        android:layout_marginHorizontal="24dp" android:layout_marginTop="12dp" android:hint="密码"
+        android:inputType="textPassword" android:background="@drawable/bg_input" android:paddingHorizontal="14dp" />
+    <EditText android:id="@+id/etConfirm" android:layout_width="match_parent" android:layout_height="50dp"
+        android:layout_marginHorizontal="24dp" android:layout_marginTop="12dp" android:hint="确认密码"
+        android:inputType="textPassword" android:background="@drawable/bg_input" android:paddingHorizontal="14dp" />
+    <TextView android:id="@+id/tvError" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginHorizontal="28dp" android:layout_marginTop="8dp" android:textColor="#C62828" android:textSize="13sp" />
+    <Button android:id="@+id/btnRegister" android:layout_width="match_parent" android:layout_height="52dp"
+        android:layout_marginHorizontal="24dp" android:layout_marginTop="16dp" android:text="注 册"
+        android:backgroundTint="@color/primary" android:textColor="#FFFFFF" />
+</LinearLayout>

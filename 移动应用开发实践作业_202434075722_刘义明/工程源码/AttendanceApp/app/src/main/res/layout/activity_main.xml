@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/bg">
+    <LinearLayout android:id="@+id/topArea" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:background="@color/primary" android:padding="16dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="今日课表" android:textColor="#FFFFFF" android:textSize="22sp" android:textStyle="bold" />
+        <TextView android:id="@+id/tvDate" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="4dp" android:textColor="#DCE6F1" android:textSize="13sp" />
+        <TextView android:id="@+id/tvSummary" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="2dp" android:textColor="#FFFFFF" android:textSize="13sp" />
+    </LinearLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/rvSchedule"
+        android:layout_width="match_parent" android:layout_height="match_parent"
+        android:layout_below="@id/topArea" android:layout_above="@id/bottomNav"
+        android:padding="12dp" android:clipToPadding="false" />
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/fabAdd" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true" android:layout_above="@id/bottomNav"
+        android:layout_margin="20dp" android:contentDescription="新增课程" android:src="@android:drawable/ic_input_add" />
+    <LinearLayout android:id="@+id/bottomNav" android:layout_width="match_parent" android:layout_height="56dp"
+        android:layout_alignParentBottom="true" android:orientation="horizontal" android:background="#FFFFFF">
+        <TextView android:id="@+id/tvNavSchedule" android:layout_width="0dp" android:layout_height="match_parent"
+            android:layout_weight="1" android:gravity="center" android:text="课表" android:textColor="@color/primary" android:textSize="15sp" />
+        <TextView android:id="@+id/tvNavRecord" android:layout_width="0dp" android:layout_height="match_parent"
+            android:layout_weight="1" android:gravity="center" android:text="记录" android:textColor="#8A94A6" android:textSize="15sp" />
+        <TextView android:id="@+id/tvNavSettings" android:layout_width="0dp" android:layout_height="match_parent"
+            android:layout_weight="1" android:gravity="center" android:text="设置" android:textColor="#8A94A6" android:textSize="15sp" />
+    </LinearLayout>
+</RelativeLayout>

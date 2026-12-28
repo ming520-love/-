@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/bg">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="16dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="设置" android:textColor="@color/primary_dark" android:textSize="22sp" android:textStyle="bold" />
+        <TextView android:id="@+id/tvUserName" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" android:textSize="20sp" android:textStyle="bold" />
+        <TextView android:id="@+id/tvAccount" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="4dp" android:textSize="14sp" />
+        <com.google.android.material.switchmaterial.SwitchMaterial android:id="@+id/swReminder"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="20dp" android:text="上课签到提醒" android:textSize="16sp" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" android:gravity="center_vertical" android:orientation="horizontal">
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:text="提前提醒时间（分钟）" android:textSize="16sp" />
+            <Spinner android:id="@+id/spAdvance" android:layout_width="100dp" android:layout_height="44dp" />
+        </LinearLayout>
+        <com.google.android.material.switchmaterial.SwitchMaterial android:id="@+id/swNotify"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" android:text="签到提醒通知" android:textSize="16sp" />
+        <Button android:id="@+id/btnLogout" android:layout_width="match_parent" android:layout_height="50dp"
+            android:layout_marginTop="24dp" android:text="退出登录" android:backgroundTint="#FDECEA" android:textColor="#C62828" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="32dp" android:text="版权说明" android:textSize="16sp" android:textStyle="bold" />
+        <TextView android:id="@+id/tvCopyright" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="6dp" android:textSize="13sp" android:textColor="@color/text_sub" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="56dp"
+            android:layout_marginTop="24dp" android:orientation="horizontal">
+            <TextView android:id="@+id/tvNavSchedule" android:layout_width="0dp" android:layout_height="match_parent"
+                android:layout_weight="1" android:gravity="center" android:text="课表" android:textColor="#8A94A6" android:textSize="15sp" />
+            <TextView android:id="@+id/tvNavRecord" android:layout_width="0dp" android:layout_height="match_parent"
+                android:layout_weight="1" android:gravity="center" android:text="记录" android:textColor="#8A94A6" android:textSize="15sp" />
+            <TextView android:id="@+id/tvNavSettings" android:layout_width="0dp" android:layout_height="match_parent"
+                android:layout_weight="1" android:gravity="center" android:text="设置" android:textColor="@color/primary" android:textSize="15sp" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
